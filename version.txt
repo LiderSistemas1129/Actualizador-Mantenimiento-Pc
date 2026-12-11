@@ -1,3 +1,3 @@
-version=5.64
-sha256=1d323722f6182549e6f8e9a50aafd00c29bbcfeb80444c21a391736358bd9616
-file=MantenimientoPC-v5.64.exe
+version=5.65
+sha256=bd6e0544f41ae0f8fb28d37d088412abffb2fc16f0250cb66b07746bf5f09709
+file=MantenimientoPC-v5.65.exe
